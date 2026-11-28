@@ -129,7 +129,7 @@
                     ●　UKVI customer number<br><br>
                     You’ll also need access to the mobile phone number or email address you use to sign in to your UKVI account.<br><br>
                 </p2>
-                <button style="height: 50px; width: 50%; font-size: 18px; font-weight: bold; color: white; background-color: #127f26;">View your eVISA and get a share code ＞</button>
+                <button id="button1" style="height: 50px; width: 50%; font-size: 18px; font-weight: bold; color: white; background-color: #127f26;">View your eVISA and get a share code ＞</button>
 
             </div>
 
@@ -141,6 +141,16 @@
                     Academic Demo Only - Not affiliated with GOV.UK (Web設計課程防詐分析練習)
                 </p>
             </div>
+
+            <script>
+                function to2nd(){
+                window.location.href = "input.html";
+                }
+
+                document.getElementById("button1").addEventListener("click", to2nd);
+            </script>
+
+
             
         </body>
 

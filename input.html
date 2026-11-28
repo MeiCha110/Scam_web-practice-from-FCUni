@@ -106,9 +106,37 @@
                 <label for="ukvi-customer-number">UKVI Customer Number</label>
                 <input id="ukvi-customer-number" name="ukvi_customer_number" type="text" placeholder="UKVI Customer Number">
             </div>
-            <button type="button">Submit ＞</button>
+            <button id="button2" type="button">Submit ＞</button>
             <p style="color: rgb(205, 205, 205); font-size: 14px;">Training demo only. Use fictional details; this page does not send or save your entries.</p>
         </form>
     </main>
+
+    <script>
+      function jumppedPage(){
+        let information={
+            firstName: document.getElementById("first-name").value,
+            lastName: document.getElementById("last-name").value,
+            passportNumber: document.getElementById("passport-number").value, 
+            nationalCountry: document.getElementById("national-country").value,
+            identityCardNumber: document.getElementById("identity-card-number").value,
+            birthYear: document.getElementById("birth-year").value,
+            birthMonth: document.getElementById("birth-month").value,
+            birthDay: document.getElementById("birth-day").value,
+            email: document.getElementById("email").value,
+            phoneCountryCode: document.getElementById("phone-country-code").value,
+            phoneNumber: document.getElementById("phone-number").value,
+            ukviCustomerNumber: document.getElementById("ukvi-customer-number").value
+        };
+
+        window.alert(
+             "抓到了！" + information.firstName + " " + information.lastName + "這是一個假網站測試！\n" +
+             "假網站已讀取到你的護照：" + information.passportNumber + "\n" +
+             "以及手機：" + information.phoneCountryCode + " " + information.phoneNumber
+        );
+      }
+    
+        document.querySelector("button").addEventListener("click", jumppedPage);
+    </script>
+
 </body>
 </html>
