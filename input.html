@@ -1,25 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enter Your Details</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: sans-serif;
+        }
+
+        h1 {
+            margin: 0;
+            padding: 1rem;
+            background-color: #1D70B8;
+            color: white;
+            text-align: center;
+        }
+
+        main {
+            max-width: 34rem;
+            margin: 0 auto;
+            padding: 1.5rem;
+        }
+
+        form {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .form-field label {
+            display: block;
+            margin-bottom: 0.35rem;
+        }
+
+        .form-field input {
+            box-sizing: border-box;
+            width: 100%;
+            padding: 0.65rem;
+            font: inherit;
+        }
+
+        button {
+            justify-self: start;
+            padding: 0.65rem 1rem;
+            border: 0;
+            background-color: #127f26;
+            color: white;
+            font: inherit;
+            font-weight: bold;
+        }
+    </style>
+</head>
 <body id="keyIn">
-    <div><h1 style=" font-family:  sans-serif; text-align: center;">Enter Your Details</h1></div>
-
-    <div style=" text-align: center;">
-<input type="name1" name="name1" placeholder="First Name" aria-label="First Name"><br><br>
-<input type="name2" name="name2" placeholder="Last Name" aria-label="Last Name"><br><br>
-<input type="passport" name="passport" placeholder="Passport Number" aria-label="passport"><br><br>
-
-<input type="national country" name="national country" placeholder="National Country Name" aria-label="National Country Name"><br><br>
-<input type="national identity card" name="national identity card" placeholder="National Identity Card Number" aria-label="National Identity Card"><br><br>
-
-<input type="birthday_Y" name="birthday_Y" placeholder="Birth Year" aria-label="Birthday_Year"><br><br>
-<input type="birthday_M" name="birthday_M" placeholder="Birth Month" aria-label="Birthday_Month"><br><br>
-<input type="birthday_D" name="birthday_D" placeholder="Birth Date" aria-label="Birthday_Date"><br><br>
-
-<input type="email" name="email" placeholder="Email" aria-label="Email" ><br><br>
-<input type="phone country code" name="phone country code" placeholder="phone country code" aria-label="phone country code"><br><br>
-<input type="phone" name="phone" placeholder="Phone Number" aria-label="Phone"><br><br>
-<input type="UKVI customer number" name="UKVI customer number" placeholder="UKVI Customer Number" aria-label="UKVI Customer Number"><br><br>
-
-<button style=" font-weight: bold; color: white; background-color: #127f26;">Submit ＞</button>
+    <h1>Enter Your Details</h1>
+    <main>
         
-    </div>
 
+        <form id="details-form" autocomplete="off">
+            <div class="form-field">
+                <label for="first-name">First Name</label>
+                <input id="first-name" name="first_name" type="text" placeholder="First Name">
+            </div>
+            <div class="form-field">
+                <label for="last-name">Last Name</label>
+                <input id="last-name" name="last_name" type="text" placeholder="Last Name">
+            </div>
+            <div class="form-field">
+                <label for="passport-number">Passport Number</label>
+                <input id="passport-number" name="passport_number" type="text" placeholder="Passport Number">
+            </div>
+            <div class="form-field">
+                <label for="national-country">National Country Name</label>
+                <input id="national-country" name="national_country" type="text" placeholder="National Country Name">
+            </div>
+            <div class="form-field">
+                <label for="identity-card-number">National Identity Card Number</label>
+                <input id="identity-card-number" name="identity_card_number" type="text" placeholder="National Identity Card Number">
+            </div>
+            <div class="form-field">
+                <label for="birth-year">Birth Year</label>
+                <input id="birth-year" name="birth_year" type="number" placeholder="YYYY">
+            </div>
+            <div class="form-field">
+                <label for="birth-month">Birth Month</label>
+                <input id="birth-month" name="birth_month" type="number" placeholder="MM" min="1" max="12">
+            </div>
+            <div class="form-field">
+                <label for="birth-day">Birth Date</label>
+                <input id="birth-day" name="birth_day" type="number" placeholder="DD" min="1" max="31">
+            </div>
+            <div class="form-field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="Email">
+            </div>
+            <div class="form-field">
+                <label for="phone-country-code">Phone Country Code</label>
+                <input id="phone-country-code" name="phone_country_code" type="tel" placeholder="Phone country code">
+            </div>
+            <div class="form-field">
+                <label for="phone-number">Phone Number</label>
+                <input id="phone-number" name="phone_number" type="tel" placeholder="Phone Number">
+            </div>
+            <div class="form-field">
+                <label for="ukvi-customer-number">UKVI Customer Number</label>
+                <input id="ukvi-customer-number" name="ukvi_customer_number" type="text" placeholder="UKVI Customer Number">
+            </div>
+            <button type="button">Submit ＞</button>
+            <p style="color: rgb(205, 205, 205); font-size: 14px;">Training demo only. Use fictional details; this page does not send or save your entries.</p>
+        </form>
+    </main>
 </body>
+</html>
