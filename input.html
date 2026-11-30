@@ -52,7 +52,7 @@
         }
     </style>
 </head>
-<body id="keyIn">
+<body id="keyIn2">
     <h1>Enter Your Details</h1>
     <main>
         
@@ -74,10 +74,7 @@
                 <label for="national-country">National Country Name</label>
                 <input id="national-country" name="national_country" type="text" placeholder="National Country Name">
             </div>
-            <div class="form-field">
-                <label for="identity-card-number">National Identity Card Number</label>
-                <input id="identity-card-number" name="identity_card_number" type="text" placeholder="National Identity Card Number">
-            </div>
+            
             <div class="form-field">
                 <label for="birth-year">Birth Year</label>
                 <input id="birth-year" name="birth_year" type="number" placeholder="YYYY">
@@ -90,18 +87,7 @@
                 <label for="birth-day">Birth Date</label>
                 <input id="birth-day" name="birth_day" type="number" placeholder="DD" min="1" max="31">
             </div>
-            <div class="form-field">
-                <label for="email">Email</label>
-                <input id="email" name="email" type="email" placeholder="Email">
-            </div>
-            <div class="form-field">
-                <label for="phone-country-code">Phone Country Code</label>
-                <input id="phone-country-code" name="phone_country_code" type="tel" placeholder="Phone country code">
-            </div>
-            <div class="form-field">
-                <label for="phone-number">Phone Number</label>
-                <input id="phone-number" name="phone_number" type="tel" placeholder="Phone Number">
-            </div>
+            
             <div class="form-field">
                 <label for="ukvi-customer-number">UKVI Customer Number</label>
                 <input id="ukvi-customer-number" name="ukvi_customer_number" type="text" placeholder="UKVI Customer Number">
@@ -110,33 +96,9 @@
             <p style="color: rgb(205, 205, 205); font-size: 14px;">Training demo only. Use fictional details; this page does not send or save your entries.</p>
         </form>
     </main>
+   
 
-    <script>
-      function jumppedPage(){
-        let information={
-            firstName: document.getElementById("first-name").value,
-            lastName: document.getElementById("last-name").value,
-            passportNumber: document.getElementById("passport-number").value, 
-            nationalCountry: document.getElementById("national-country").value,
-            identityCardNumber: document.getElementById("identity-card-number").value,
-            birthYear: document.getElementById("birth-year").value,
-            birthMonth: document.getElementById("birth-month").value,
-            birthDay: document.getElementById("birth-day").value,
-            email: document.getElementById("email").value,
-            phoneCountryCode: document.getElementById("phone-country-code").value,
-            phoneNumber: document.getElementById("phone-number").value,
-            ukviCustomerNumber: document.getElementById("ukvi-customer-number").value
-        };
-
-        window.alert(
-             "抓到了！" + information.firstName + " " + information.lastName + "這是一個假網站測試！\n" +
-             "假網站已讀取到你的護照：" + information.passportNumber + "\n" +
-             "以及手機：" + information.phoneCountryCode + " " + information.phoneNumber
-        );
-      }
-    
-        document.querySelector("button").addEventListener("click", jumppedPage);
-    </script>
-
+    <script src="action.js"></script>
+      
 </body>
 </html>

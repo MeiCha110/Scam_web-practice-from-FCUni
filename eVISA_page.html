@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>eVISA</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background-color: #ffffff;
+    }
+
+    .topICON {
+      background-color: #1D70B8;
+      height: 60px;
+      width: 100%;
+    }
+
+    /* 外層置中容器，跟 GOV.UK 一樣留白但不會擠成一團 */
+    .container {
+      max-width: 650px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+
+    /* 真正的兩欄 Grid：左欄 180px 放標題，右欄 1fr 放資料 */
+    .status-grid {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+    }
+
+    /* 讓每個格子都有跟 GOV.UK 一樣的上下留白與灰色底線 */
+    .status-grid div {
+      padding: 14px 0;
+      border-bottom: 1px solid #b1b4b6;
+      font-size: 16px;
+    }
+
+    .label {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topICON">
+    <img src="icon.png" alt="UK_GOV" style="width: auto; height: 60px; margin-left: 20px;">
+  </div>
+
+  <div class="container">
+    <h1 style="font-size: 40px;font-weight: bold;">Your immigration status (eVisa)</h1>
+
+   
+    <div class="status-grid">
+      <div class="label">Name</div>
+      <div id="show-name">YI HUI LEE</div>
+
+      <div class="label">Date of birth</div>
+      <div id="show-dob">22 September 1996</div>
+
+      <div class="label">Nationality</div>
+      <div id="show-country">TWN</div>
+
+      <div class="label">Status</div>
+      <div id="show-status" style="color: #d4351c; font-weight: bold;">Cancelled</div>
+    </div>
+    <div style="margin-top: 20px; text-align: center;">
+      <p style="font-size: 16px; ">You can use this eVisa to prove your immigration status in the UK.</p>
+    
+     <button id="button3" style=" text-align: center; margin: 20px; height: 80px; width: 50%; font-size: 18px; font-weight: bold; color: white; background-color: #127f26;">Click here to send information to apply for an eVisa again＞</button>
+  
+</div>
+
+<div>
+    <p style="grid-column: 1 / 3; text-align: center; color: #666; font-size: 12px; margin-top: 20px;">
+                    Academic Demo Only - Not affiliated with GOV.UK (Web設計課程防詐分析練習)
+                </p>
+</div>
+
+
+  <script>
+    // 1. 從 sessionStorage 拿出第二頁存的資料
+    let data = JSON.parse(sessionStorage.getItem("information"));
+
+    // 2. 如果有抓到資料，就用 JS 動態塞進上面對應的 id 格子裡！
+    if (data) {
+      document.getElementById("show-name").innerText = data.firstName + " " + data.lastName;
+      document.getElementById("show-dob").innerText = data.birthYear + " / " + data.birthMonth + " / " + data.birthDay;
+      document.getElementById("show-country").innerText = data.nationalCountry;
+    }
+
+    let button3 = document.getElementById("button3");
+    if(button3){
+      button3.addEventListener("click", function() {
+        // 3. 按下按鈕後，跳轉到第二頁
+        window.location.href = "imput2.html";
+      });
+    }
+  </script>
+
+</body>
+</html>
